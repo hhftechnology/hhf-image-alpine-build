@@ -1,0 +1,53 @@
+{
+  "slug": "alpine-build",
+  "variant": "default",
+  "target": "",
+  "source_image": "docker.io/library/alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+  "source_index_digest": "sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+  "source_amd64_manifest": "sha256:4982316723c1242097cdb63f1362899011d8f95168da8a619a774453b7d9e1c1",
+  "source_revision": "147b9428e1d7883705f06daa898840309583b54e",
+  "source_url": "https://github.com/alpinelinux/docker-alpine",
+  "upstream_version": "build-base 0.5-r4 / GCC 15.2.0-r9",
+  "license": "Official Alpine package licenses (GCC GPLv3 with runtime exception, binutils GPLv3 etc.); exact per-package corresponding source remains to be collected.",
+  "release_status": "HOLD: corresponding source+notices for each compiler package and stale/superseded APK retention, no namespace adoption.",
+  "platforms_defined": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "platforms_tested": [
+    "linux/amd64"
+  ],
+  "test": "tests/smoke.sh",
+  "image_tag": "hhf-factory-batch3/alpine-build:local-20261231",
+  "status": "LOCAL_SMOKE_PASS",
+  "source_arm64_manifest": "sha256:b5ac4df5e99669dffdfe70f57cf3002dc86c84de66424814811c8c035428ed4a",
+  "source_artifact_type": "official OCI index (base-derived, no full distribution source rebuild)",
+  "source_archive_sha256": null,
+  "dependencies": [],
+  "recipe_implementation_license": "HHF independently authored recipe; owner-selected publication license pending",
+  "publication_approved": false,
+  "release_gates": [
+    "Native ARM64 absent",
+    "Exact digest security scan+SBOM+attestation absent",
+    "Complete source redistribution obligations and required notices/copyright unverified",
+    "Public and private registry collision/permissions final check absent",
+    "Owner publication approval absent"
+  ],
+  "policy_sources": [
+    "https://busybox.net/license.html"
+  ],
+  "tested_image_id": "sha256:ee1d6d1f65a8a948a0bfd44d33155851dcb37aaddfc8fae6d2ec734266d6e0fc",
+  "tested_image_architecture": "amd64",
+  "tested_image_user": "1000:1000",
+  "tested_image_size_bytes": 103167455,
+  "native_build_exit": 0,
+  "native_smoke_exit": 0,
+  "evidence": "final-smoke.log",
+  "files_sha256": {
+    "apk-lock/amd64.sha256": "261115ca24e0e78a243edb90de3fb52716f50f6e1587434bcd578ab4542a0a35",
+    "apk-lock/arm64.sha256": "8f612aa9fabf8a9fd911730b11e688cc57a9d9179d6630c7feb9583b70b4964c",
+    "Dockerfile": "6e93aaaf6f53b3f2a2ef6f72bb1f82eb85c45f4280be2f38a38366faf48de0eb",
+    "docs/package-provenance.json": "4a48e8b51ec0856c0c68311de7784e522e53655dc16531c99e5bc8a71f33d664",
+    "tests/smoke.sh": "8ed11332d0b50d2aad59fd67829b522cb438cb7c51a0e073d727d16abaf5cb4a"
+  }
+}

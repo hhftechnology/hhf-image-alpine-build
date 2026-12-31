@@ -1,0 +1,3 @@
+# Third-party notices
+
+Official Alpine OCI alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e, source https://github.com/alpinelinux/docker-alpine revision 147b9428e1d7883705f06daa898840309583b54e. The build-base toolchain closure includes GNU GPL/LGPL components, their exceptions and separate permissive license components. Exact patched source, notices and source-availability obligations for the binary closure still require complete review; no release may use this local evidence as blanket clearance. APK file locks obtained from official repository and verified via SHA256 + package signature enforcement.

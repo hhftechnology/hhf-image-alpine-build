@@ -1,0 +1,26 @@
+{
+  "central_commit": "45ffe4bd6dfc936a036b34fe0e9000c7ac07bd73",
+  "staged_recipe_metadata_sha256": "97a64534be2fff14b86c87837a1c29b1cd79c359023047cb14af46d6a5dd8c3f",
+  "recipe_payload_sha256": {
+    "apk-lock/amd64.sha256": "261115ca24e0e78a243edb90de3fb52716f50f6e1587434bcd578ab4542a0a35",
+    "apk-lock/arm64.sha256": "8f612aa9fabf8a9fd911730b11e688cc57a9d9179d6630c7feb9583b70b4964c",
+    "Dockerfile": "6e93aaaf6f53b3f2a2ef6f72bb1f82eb85c45f4280be2f38a38366faf48de0eb",
+    "docs/package-provenance.json": "4a48e8b51ec0856c0c68311de7784e522e53655dc16531c99e5bc8a71f33d664",
+    "tests/smoke.sh": "8ed11332d0b50d2aad59fd67829b522cb438cb7c51a0e073d727d16abaf5cb4a"
+  },
+  "copied_payload_sha256": {
+    "Dockerfile": "6e93aaaf6f53b3f2a2ef6f72bb1f82eb85c45f4280be2f38a38366faf48de0eb",
+    "NOTICE.md": "64c24e9cbc73a3d4b09b37298c52375f1b8ae8a28b342a5183fd46277a3a5449",
+    "PROVENANCE.md": "89068b9cb249ca85123abf6f5c4dc895fbf83e21310d31fb611e86112583ea4e",
+    "recipe.json": "6896811745a958a83ed2ef97508f01b33650c6b58948cb27a7c2d4abfb3fa6d5",
+    "apk-lock/amd64.sha256": "261115ca24e0e78a243edb90de3fb52716f50f6e1587434bcd578ab4542a0a35",
+    "apk-lock/arm64.sha256": "8f612aa9fabf8a9fd911730b11e688cc57a9d9179d6630c7feb9583b70b4964c",
+    "docs/package-provenance.json": "4a48e8b51ec0856c0c68311de7784e522e53655dc16531c99e5bc8a71f33d664",
+    "tests/smoke.sh": "8ed11332d0b50d2aad59fd67829b522cb438cb7c51a0e073d727d16abaf5cb4a"
+  },
+  "omitted_source_only": [],
+  "normalized": [
+    "recipe.json CRLF to LF"
+  ],
+  "publishable": false
+}
