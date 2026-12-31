@@ -8,7 +8,7 @@ Rootless musl C/C\+\+ static build toolchain with exact pinned native Alpine pac
 **Source recipe only. No published HHF image is claimed by this documentation.**
 
 Test results below apply only to the reviewed recipe commit, not to a later build or release.
-Reviewed recipe: [`9fb361064d38579005939590c0c0dd19af013fda`](https://github.com/hhftechnology/hhf-image-alpine-build/tree/9fb361064d38579005939590c0c0dd19af013fda).
+Reviewed recipe: [`c71da24a9880e929406b1465f2f49e382321ac61`](https://github.com/hhftechnology/hhf-image-alpine-build/tree/c71da24a9880e929406b1465f2f49e382321ac61).
 
 ## Provenance and license
 
@@ -30,7 +30,7 @@ Reviewed recipe: [`9fb361064d38579005939590c0c0dd19af013fda`](https://github.com
 Use a native machine matching the selected platform. Keep this documentation checkout (including any generated Compose file) and create a separate worktree at the exact reviewed recipe commit. These commands build/test a local candidate; they do not publish it.
 
 ```sh
-git worktree add --detach ../hhf-image-alpine-build-reviewed 9fb361064d38579005939590c0c0dd19af013fda
+git worktree add --detach ../hhf-image-alpine-build-reviewed c71da24a9880e929406b1465f2f49e382321ac61
 ```
 
 **default:**
@@ -46,7 +46,9 @@ git worktree add --detach ../hhf-image-alpine-build-reviewed 9fb361064d385790059
 ## Verification evidence
 
 - **PASS** — Staged native AMD64 runtime scope: Staged AMD64 actual offline GCC/Make static C and C\+\+ build and execution, ELF interpreter absence, UID/GID 1000 and read\-only root rejection\. Both architectures have exact package locks; hosted ARM64 pending\.
-- **PENDING** — Hosted exact native runtime and vulnerability gate: No hosted evidence yet; release held until all licensing, security, signing, registry, native proof and publication authorization gates clear\.
+- **PASS** — [Hosted native AMD64 and ARM64 runtime acceptance](https://github.com/hhftechnology/hhf-image-alpine-build/actions/runs/52944403297): Exact source recipe c71da24a9880e929406b1465f2f49e382321ac61: Native AMD64 and ARM64 real locked Alpine package closure build, offline rootless static C/C\+\+ compile and execution, no ELF interpreter and read\-only root denial\.
+- **HOLD** — [Hosted exact\-image SBOM and strict vulnerability gate](https://github.com/hhftechnology/hhf-image-alpine-build/actions/runs/52944403297): 19 High, 14 Medium, 38 SBOM packages per architecture; 10 unique High CVEs, no Critical or ignored\. Strict scanner exit 2\. Five binutils 2\.45\.1\-r1 CPE findings have no listed stable fix; no waiver\.
+- **HOLD** — Release approval and redistribution: Native AMD64 and ARM64 static C/C\+\+ compile and execution passed; strict scan refused 19 High each \(10 unique\), including five binutils CPE findings with no stable fix entry\. Review signed package refresh and exact full notices/source; no suppression or promotion\.
 
 ## Runtime interface
 
